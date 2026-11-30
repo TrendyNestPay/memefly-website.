@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MEMEFLY ($MFLY) | Fly Together</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#07130e;color:#f5fff5;font-family:Arial,sans-serif}
+header{padding:20px 7%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #24422d}
+.logo{font-size:23px;font-weight:900;color:#b8ff65}
+nav a{color:white;text-decoration:none;margin-left:18px;font-size:14px}
+.hero{text-align:center;padding:90px 20px 75px;background:radial-gradient(circle at center,#1d4828,#07130e 70%)}
+.frog{font-size:100px}
+h1{font-size:clamp(45px,9vw,76px);margin:15px 0;color:#b8ff65}
+.hero p{max-width:650px;margin:20px auto;color:#c0d1c3;font-size:18px;line-height:1.7}
+.btn{display:inline-block;background:#b8ff65;color:#10200e;padding:14px 23px;border-radius:9px;text-decoration:none;font-weight:bold;margin:8px}
+.btn.outline{background:transparent;border:1px solid #b8ff65;color:#b8ff65}
+section{padding:65px 8%;text-align:center}
+h2{font-size:34px;color:#b8ff65}
+.muted{color:#b4c5b8;line-height:1.8}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px;margin-top:35px}
+.card{background:#11271a;border:1px solid #294c30;border-radius:15px;padding:25px}
+.card h3{color:#b8ff65}
+.address{background:#102419;border:1px solid #426b38;padding:20px;border-radius:12px;overflow-wrap:anywhere;margin:25px auto;max-width:750px}
+code{color:#d9ffb9}
+button{padding:12px 18px;border:0;border-radius:8px;background:#b8ff65;font-weight:bold;cursor:pointer;margin-top:15px}
+footer{padding:30px 15px;text-align:center;border-top:1px solid #294c30;color:#9caf9e;font-size:13px}
+@media(max-width:600px){nav{display:none}.hero{padding-top:60px}}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">🐸 MEMEFLY</div>
+<nav>
+<a href="#about">About</a>
+<a href="#token">Token</a>
+<a href="#community">Community</a>
+</nav>
+</header>
+
+<div class="hero">
+<div class="frog">🐸</div>
+<p>THE NEXT WAVE OF MEMES IS HERE!</p>
+<h1>MEMEFLY</h1>
+<p>A community-driven Solana meme coin built around creativity, community participation and the fun of the crypto ecosystem.</p>
+<a class="btn" href="https://t.me/mflyofficial">JOIN TELEGRAM 🚀</a>
+<a class="btn outline" href="https://x.com/Memeflow1xim">FOLLOW ON X</a>
+</div>
+
+<section id="about">
+<h2>Discover. Connect. Fly.</h2>
+<p class="muted">MEMEFLY is about bringing people together through memes, creativity and community participation. Join the movement and grow with the flock!</p>
+<div class="cards">
+<div class="card"><h3>🐸 Community</h3><p class="muted">A community-powered project where everyone can participate.</p></div>
+<div class="card"><h3>⚡ Solana</h3><p class="muted">MEMEFLY is presented as a Solana meme coin.</p></div>
+<div class="card"><h3>🌍 Together</h3><p class="muted">Discover, connect, share and build together.</p></div>
+</div>
+</section>
+
+<section id="token">
+<h2>Meet $MFLY</h2>
+<p class="muted">Official contract address supplied by the project owner:</p>
+<div class="address">
+<code id="ca">MyV6DErwZqfnjvjFmRrMtyzjuFog76axB2p5Sovpump</code><br>
+<button onclick="copyAddress()">COPY CONTRACT ADDRESS</button>
+</div>
+<p class="muted">Network: Solana<br>Symbol: $MFLY</p>
+<p class="muted">Always verify the contract independently before making transactions. Tokenomics and supply details are not yet confirmed on this website.</p>
+</section>
+
+<section>
+<h2>Our Journey</h2>
+<div class="cards">
+<div class="card"><h3>Phase 1</h3><p class="muted">Build the community and share official information.</p></div>
+<div class="card"><h3>Phase 2</h3><p class="muted">Grow meme culture and community participation.</p></div>
+<div class="card"><h3>Phase 3</h3><p class="muted">Explore future community-led initiatives.</p></div>
+</div>
+<p class="muted">These are proposed goals, not completed milestones.</p>
+</section>
+
+<section id="community">
+<h2>Join The MEMEFLY Movement!</h2>
+<p class="muted">Welcome to the official MEMEFLY community.</p>
+<a class="btn" href="https://t.me/mflyofficial">TELEGRAM ↗</a>
+<a class="btn outline" href="https://x.com/Memeflow1xim">OFFICIAL X ↗</a>
+</section>
+
+<footer>
+🐸 MEMEFLY ($MFLY)<br><br>
+Discover. Connect. Share. Fly with MEMEFLY!<br><br>
+Cryptocurrency is risky. This website is informational, not financial advice. Verify all token details before trading.
+</footer>
+
+<script>
+function copyAddress(){
+const a=document.getElementById('ca').innerText;
+if(navigator.clipboard){
+navigator.clipboard.writeText(a).then(()=>alert('Contract address copied!')).catch(()=>alert(a));
+}else{alert(a)}
+}
+</script>
+</body>
+</html>
